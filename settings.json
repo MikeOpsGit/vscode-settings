@@ -14,6 +14,17 @@
     "kilo-code.new.agentManager.nextTerminal",
     "matlab.interrupt"
   ],
+  "workbench.editorAssociations": {
+      "*.svg": "imagePreview.previewEditor"
+  },
+  "scm.diffDecorationsGutterPattern": {
+      "added": true
+  },
+  "diffEditor.experimental.showMoves": true,
+  "files.enableTrash": false,
+  "diffEditor.maxComputationTime": 0,
+  "files.autoSave": "off",
+  "files.autoSaveDelay": 1000,
 
   // Terminal
   "terminal.integrated.defaultProfile.windows": "PowerShell",
@@ -168,12 +179,27 @@
       "XCVR"
   ],
 
+  // Git Blame
+  "gitblame.extendedHoverInformation": "inline-status",
+  "gitblame.inlineMessageEnabled": true,
+  "gitblame.inlineMessageNoCommit": "",
+  "gitblame.inlineMessageFormat": "${author.name} (${time.ago})",
+  "gitblame.inlineMessageMargin": 5,
+  "gitblame.delayBlame": 800,
+
   // Python
   "jupyter.interactiveWindow.creationMode": "perFile",
   "[python]": {
     "diffEditor.ignoreTrimWhitespace": false
   },
   "python.defaultInterpreterPath": "c:\\Program Files\\Python313\\python.exe",
+  "python.analysis.typeCheckingMode": "standard",
+
+  // TCL
+  "tclLsp.diagnostics.W111": false,
+
+  // VBA
+  "workbench.iconTheme": "vs-seti-vba",
 
   // AHK
   "AHK++.v1.file": {
