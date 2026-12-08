@@ -42,30 +42,36 @@
       "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
+      "key": "ctrl+alt+z",
+      "command": "git.revertSelectedRanges",
+      "when": "editorTextFocus && !operationInProgress && resourceScheme == 'vscode-remote'"
+    },
+    {
     "key": "ctrl+alt+s",
     "command": "git.stageSelectedRanges",
     "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
+      "key": "ctrl+alt+s",
+      "command": "git.stageSelectedRanges",
+      "when": "editorTextFocus && !operationInProgress && resourceScheme == 'vscode-remote'"
+    },
+    {
       "key": "ctrl+shift+alt+s",
-      "command": "git.unstageSelectedRanges",
-      "when": "editorTextFocus && isInDiffEditor && isInDiffRightEditor && !operationInProgress && resourceScheme == 'git'"
+      "command": "git.unstageSelectedRanges"
     },
     // * Removed
     {
       "key": "ctrl+k ctrl+r",
       "command": "-git.revertSelectedRanges",
-      "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
       "key": "ctrl+k ctrl+alt+s",
       "command": "-git.stageSelectedRanges",
-      "when": "editorTextFocus && !operationInProgress && resourceScheme == 'file'"
     },
     {
       "key": "ctrl+k ctrl+n",
       "command": "-git.unstageSelectedRanges",
-      "when": "editorTextFocus && isInDiffEditor && isInDiffRightEditor && !operationInProgress && resourceScheme == 'git'"
     },
 
   // * Commenting
