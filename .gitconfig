@@ -1,0 +1,27 @@
+[core]
+	editor = code --wait
+	excludesfile = ~/.gitignore_global
+[user]
+	name = MikeOpsGit
+	email = michael.john.marais379@gmail.com
+[pull]
+	ff = only
+[push]
+	default = simple
+	autoSetupRemote = true
+[rebase]
+	autoSquash = true
+[maintenance]
+
+[diff]
+	tool = vscode
+[difftool "vscode"]
+	cmd = code --wait --diff $LOCAL $REMOTE
+[difftool]
+	prompt = false
+[alias]
+	fix = "!f() { git commit --fixup "$1" && git rebase -i --autosquash "$1~1"; }; f"
+	fix-continue = "!f() { git rebase -i --autosquash "$1~1"; }; f"
+	st = status
+	co = checkout
+	ci = commit
