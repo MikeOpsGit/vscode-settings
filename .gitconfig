@@ -4,6 +4,8 @@
 [user]
 	name = MikeOpsGit
 	email = michael.john.marais379@gmail.com
+[fetch]
+    all = true
 [pull]
 	ff = only
 [push]
@@ -11,6 +13,20 @@
 	autoSetupRemote = true
 [rebase]
 	autoSquash = true
+	autoStash = true
+	rescheduleFailedExec = true
+[rerere]
+    enabled = true
+    autoUpdate = true
+[branch]
+    sort = committerdate
+[column]
+    ui = auto
+[tag]
+    sort = version:refname
+[versionsort]
+    suffix = -rc
+    suffix = _rc
 [maintenance]
 
 [diff]
