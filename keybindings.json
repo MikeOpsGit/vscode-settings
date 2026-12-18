@@ -536,6 +536,174 @@
       "command": "workbench.action.nextEditor"
     },
 
+    // * Vim Command Line Commands
+      // Search use Ignore
+      {
+        "key": "i o n",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            {
+              "command": "toggle",
+              "args": {
+                "id": "useIgnoreFilesOn",
+                "value": [
+                  { "search.useIgnoreFiles": true }
+                ]
+              }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      {
+        "key": "i o f f",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            {
+              "command": "toggle",
+              "args": {
+                "id": "useIgnoreFilesOff",
+                "value": [
+                  { "search.useIgnoreFiles": false }
+                ]
+              }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Git Push
+      {
+        "key": "g p",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": { "text": "git push\r\n" }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Git Push Force
+      {
+        "key": "g f p",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": { "text": "git push --force\r\n" }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Git amend
+      {
+        "key": "g a m",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": { "text": "git commit --amend\r\n" }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      {
+        "key": "g a a m",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": { "text": "git commit -a --amend --no-edit\r\n" }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Git Status
+      {
+        "key": "g s",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": { "text": "git status\r\n" }
+            }
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // SCM sidebar
+      {
+        "key": "g w",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.view.scm"
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Serial Monitor
+      {
+        "key": "s m",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.view.extension.vscode-serial-monitor-tools"
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Git Graph
+      {
+        "key": "g g",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "git-graph.view"
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+      // Log Viewer
+      {
+        "key": "l o g",
+        "command": "runCommands",
+        "args": {
+          "commands": [
+            "extension.vim_escape",
+            "workbench.view.extension.log-viewer"
+          ]
+        },
+        "when": "vim.mode == 'CommandlineInProgress'"
+      },
+
     // * Removed Keybinds
     {
       "key": "alt+j",
