@@ -510,6 +510,14 @@
       "command": "-extension.vim_ctrl+d",
     },
 
+    // * Split Window Switch Rebind
+    {
+      "key": "alt+w",
+      "command": "vim.remap",
+      "args": { "after": ["<c-w>"] },
+      "when": "textInputFocus && vim.active"
+    },
+
     // * Block Mode Rebind
     {
       "key": "ctrl+v",
